@@ -1,0 +1,22 @@
+{
+  "name": "multi-industry-node-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight JSON-driven multi-industry Node.js website template.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-admin": "node scripts/reset-admin.js",
+    "migrate-template": "node scripts/migrate-template-data.js",
+    "seed-demo": "node scripts/seed-industry-demo.js",
+    "optimize-images": "node scripts/optimize-images.js",
+    "validate": "node scripts/validate.js",
+    "smoke-test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.3"
+  }
+}

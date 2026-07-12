@@ -1,0 +1,9 @@
+{
+  "username": "admin",
+  "passwordHash": "d071b8475f510b5725fa1476e7a85b953ba28ab66c5d8d58b1d034b6e851e4440d164f5d0fae106ca0e29d108bcd8186a9e8d91289e60c279762bb472f2f4904",
+  "salt": "ee4eb2f458b0b4c6c70aff3610198f59",
+  "iterations": 120000,
+  "keylen": 64,
+  "digest": "sha512",
+  "sessionSecret": "0ba70a06ef23e2dc0efcafb4194d66a5b7d94deb7b04165199b72f98fc3105f6"
+}
